@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio Display</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="theme.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="title">Portfolio Viewer</div>
+    <nav>
+      <a class="nav-link" href="index.html">Open Builder</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Portfolio (Read-only)</h1>
+
+    <section class="controls" style="margin-bottom:12px">
+      <a href="index.html">Open Builder</a>
+      <label class="import-label" style="margin-left:8px">Load JSON
+        <input id="file-load" type="file" accept="application/json" style="display:none">
+      </label>
+      <button id="clear-local" type="button">Clear Local Copy</button>
+    </section>
+
+    <section class="preview-section">
+      <div id="portfolio-preview" class="grid"></div>
+    </section>
+  </main>
+
+  <script src="display.js" defer></script>
+</body>
+</html>
