@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Student Portfolio Builder</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="theme.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="title">Portfolio Builder</div>
+        <nav>
+            <a class="nav-link" href="display.html" target="_blank" rel="noopener">Open Viewer</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Work Portfolio Builder</h1>
+
+        <section class="form-section">
+            <form id="portfolio-form">
+                <div id="projects"></div>
+
+                <div class="controls">
+                    <button type="button" id="add-project">+ Add Project</button>
+                    <button type="button" id="save-portfolio">Save to Local</button>
+                    <button type="button" id="export-portfolio">Export JSON</button>
+                    <a class="view-btn" href="display.html" target="_blank" rel="noopener">View Portfolio (read-only)</a>
+                    <label class="import-label">Import JSON
+                        <input type="file" id="import-json" accept="application/json" style="display:none">
+                    </label>
+                </div>
+            </form>
+        </section>
+
+        <section class="preview-section">
+            <h2>Portfolio Preview</h2>
+            <div id="portfolio-preview" class="grid"></div>
+        </section>
+
+    </main>
+
+    <template id="project-template">
+        <div class="project">
+            <div class="project-header">
+                <input class="project-title" type="text" placeholder="Project title">
+                <button type="button" class="remove-project">Remove</button>
+            </div>
+
+            <label>Image
+                <input type="file" accept="image/*" class="project-image-input">
+            </label>
+            <div class="image-preview"></div>
+
+            <label>Description
+                <textarea class="project-desc" rows="3" placeholder="Short description"></textarea>
+            </label>
+
+            <label>Completion Date
+                <input type="date" class="project-date">
+            </label>
+
+            <input type="hidden" class="project-image-data">
+        </div>
+    </template>
+
+    <script src="app.js" defer></script>
+</body>
+</html>
